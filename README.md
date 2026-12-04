@@ -1,1 +1,3 @@
-# circle-prop-explorer
+# equity-research
+
+Offline equity research and valuation workbench
